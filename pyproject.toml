@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privacylens"
+version = "0.1.0"
+description = "Local document metadata analyzer — see what your files reveal about you before you send them."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "PTS-6845" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+images = ["Pillow>=9"]
+
+[project.scripts]
+privacylens = "privacylens.cli:main"
+
+[project.urls]
+Homepage = "https://pts-6845.github.io/"
+Repository = "https://github.com/PTS-6845/PrivacyLens"
+
+[tool.setuptools.packages.find]
+where = ["src"]
