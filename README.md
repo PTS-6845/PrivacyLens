@@ -1,5 +1,7 @@
 # PrivacyLens
 
+![version](https://img.shields.io/badge/version-0.1-blue) ![tests](https://img.shields.io/badge/tests-19%20passing-brightgreen) ![license](https://img.shields.io/badge/license-MIT-green) ![offline](https://img.shields.io/badge/offline-yes-lightgrey)
+
 Local document metadata analyzer by **PTS-6845**. See what your files
 reveal about you before you send them — author, computer name, edit
 history, GPS coordinates in photos, tracked changes, hidden sheets.
@@ -84,3 +86,13 @@ MIT
 ---
 
 Made by PTS6845 · https://pts-6845.github.io/
+
+## Why this exists
+
+Files carry more than their visible content: author names, computer names, edit history, GPS coordinates. Most people send documents without knowing any of that is inside. PrivacyLens makes it visible first, rates the risk, and only then offers cleaning into a new copy.
+
+**Design choices:** pure Python standard library where possible (Pillow only for JPEG EXIF), no uploads, no telemetry, the original file is never modified. Parsers read raw bytes and ZIP/XML structure directly instead of trusting heavy dependencies.
+
+**Hardest part:** PDF metadata can hide in compressed object streams, where a raw-byte parser cannot see it. Instead of pretending, the tool detects that case and reports it as a limitation.
+
+Made by PTS6845 — https://pts-6845.github.io/
