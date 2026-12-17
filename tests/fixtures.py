@@ -164,9 +164,9 @@ def make_jpeg(directory: Path) -> Path:
     exif[305] = "TestSoft 2.0"       # Software
     exif[306] = "2026:12:10 12:00:00"  # DateTime
     exif[315] = "Jane Tester"        # Artist
-    exif[0x8825] = {                 # GPS IFD
-        1: "N", 2: (48.0, 53.0, 0.0),
-        3: "E", 4: (18.0, 3.0, 0.0),
+    exif[0x8825] = {                 # GPS IFD: centre of Bratislava (fictional demo point)
+        1: "N", 2: (48.0, 8.0, 56.0),
+        3: "E", 4: (17.0, 6.0, 28.0),
     }
     img.save(path, "JPEG", exif=exif)
     return path

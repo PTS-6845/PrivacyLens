@@ -45,7 +45,7 @@ Example output:
 
 ```
 photo.jpg [JPEG] — overall risk: high
-  [HIGH  ] gps_position: 48.883333, 18.050000
+  [HIGH  ] gps_position: 48.148889, 17.107778
   [MEDIUM] artist: Jane Tester
   [low   ] make: TestCam
 ```

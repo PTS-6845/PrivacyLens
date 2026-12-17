@@ -169,8 +169,8 @@ class TestImages(TempDirTest):
         self.assertEqual(found["model"], "TestCam X100")
         self.assertEqual(found["artist"], "Jane Tester")
         self.assertIn("gps_position", found)
-        self.assertIn("48.883333", found["gps_position"])
-        self.assertIn("18.050000", found["gps_position"])
+        self.assertIn("48.148889", found["gps_position"])
+        self.assertIn("17.107778", found["gps_position"])
         self.assertEqual(result.overall_risk, Severity.HIGH)
 
     def test_jpeg_clean_removes_exif(self):
